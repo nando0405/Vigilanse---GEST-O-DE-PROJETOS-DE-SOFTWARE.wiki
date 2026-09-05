@@ -1,0 +1,2 @@
+Definition of Done (DoD):
+- A definição de "pronto" é quando a tarefa já estiver testada e integrada no sistema, sem apresentar erros que impeçam o funcionamento e que atendam aos critérios de aceitação da história do usuário.
